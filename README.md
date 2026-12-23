@@ -88,7 +88,11 @@ Connect— hay que rellenarlos a mano, y tienen que cuadrar con lo que dice
   comparte. Fines: **funcionalidad de la app** y **estadísticas**. Es el id
   aleatorio de instalación de `deviceId.ts`.
 - *Actividad en la app → interacciones con la app*: **se recopila**. Fin:
-  **estadísticas**. Son los contadores del muro (`wallEvents.ts`).
+  **estadísticas**. Son los contadores del muro (`wallEvents.ts`) y los de las
+  partidas (`playEvents.ts`), con la modalidad y si es en un móvil u online.
+- *Información personal → Nombre*: **se recopila**, opcional, no se comparte.
+  Fin: **funcionalidad de la app**. Play cuenta los apodos como nombre: es el
+  que se escribe al entrar en una sala online (`onlineRoom.ts`), desde la 1.3.0.
 - *Actividad en la app → otro contenido generado por el usuario*: **se
   recopila**. Fin: **funcionalidad de la app**. Es el comentario libre del
   reporte de una carta (`cardReports.ts`).
@@ -105,8 +109,10 @@ Connect— hay que rellenarlos a mano, y tienen que cuadrar con lo que dice
 - *Data Not Linked to You*:
   - **Identifiers → User ID**: el id aleatorio de instalación. Fines: App
     Functionality, Analytics.
-  - **Usage Data → Product Interaction**: los contadores del muro. Fin:
-    Analytics.
+  - **Usage Data → Product Interaction**: los contadores del muro y los de las
+    partidas. Fin: Analytics.
+  - **User Content → Gameplay Content**: la partida de una sala online, con los
+    apodos de la mesa, desde la 1.3.0. Fin: App Functionality.
   - **User Content → Other User Content**: el comentario del reporte. Fin: App
     Functionality.
   - **Purchases → Purchase History**: lo que trata el SDK de RevenueCat. Fin:
